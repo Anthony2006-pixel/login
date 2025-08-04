@@ -103,3 +103,16 @@ input[type=button]:hover{
     background-color: blue;
     color: white;
 }
+
+@media(max-width:768px){
+    .van-jay{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .open{
+        height: 75vh;
+        width: 100vw;
+
+    }
+}
